@@ -28,6 +28,7 @@ A web app support build UI widgets / card / webpage via AI and render in browser
 
 - **Next.js 16** with App Router (React 19, TypeScript, strict mode)
 - **Tailwind CSS v4** (via `@tailwindcss/postcss`)
+- **ShadeCN** as the UI framework
 - **pnpm** as package manager (workspace enabled)
 
 Read package.json for more details.
